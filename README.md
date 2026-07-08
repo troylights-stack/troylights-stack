@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**troylights-stack/troylights-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Svitlana Zabrodchenko
+UI/UX Designer · growing into Design Engineering  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About
+
+Came to design after 4 years in customer service. Watched people struggle with systems that made no sense, then had to defend those systems anyway. That's probably why I take usability seriously. Currently designing at a web agency and learning to build what I design. Somewhere between UI/UX and Design Engineering is where I'm headed.
+
+---
+
+### Design
+
+`Figma` `UI Design` `UX Research` `Design Systems` `Prototyping`
+
+### AI Tools
+
+`Claude Code` `Codex` `VS Code`
+
+---
